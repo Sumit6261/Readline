@@ -1,0 +1,28 @@
+Rahul Sharma
+Bhopal, Madhya Pradesh | +91 98765 43210 | rahul.sharma@example.com
+linkedin.com/in/rahulsharma | github.com/rahulsharma-dev
+
+Summary
+Data-focused Computer Science graduate with an internship in analytics and three end-to-end Python projects. Skilled in SQL, Power BI and machine learning, with a record of turning raw data into decisions that save time and money.
+
+Experience
+Data Analyst Intern, Brightworks Pvt Ltd, Jun 2025 - Dec 2025
+- Automated weekly sales reporting with Python and SQL, cutting manual effort by 12 hours per week.
+- Built 4 Power BI dashboards used by 25 managers, improving forecast accuracy by 18%.
+- Cleaned and validated 50,000+ customer records using Pandas, reducing duplicate entries by 35%.
+- Ran an A/B test on email campaigns that lifted click-through rate by 14%.
+
+Projects
+- Customer Churn Predictor: trained a Scikit-learn model with 87% accuracy on 8,000 records and deployed it with Flask.
+- Sales Insights Dashboard: designed a Tableau dashboard tracking 12 KPIs across 5 regions.
+- Library Management System: developed in Python and SQLite for 3 departments, serving 400 students.
+
+Education
+B.Tech Computer Science, RGPV Bhopal, 2022 - 2026, CGPA 8.4
+
+Skills
+Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, Power BI, Tableau, MS Excel, Statistics, Data Visualization, Data Cleaning, Git, Flask, A/B Testing, Matplotlib
+
+Certifications
+Google Data Analytics Certificate, 2025
+Machine Learning Specialization, Coursera, 2024

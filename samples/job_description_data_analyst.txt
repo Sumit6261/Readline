@@ -1,0 +1,10 @@
+Data Analyst
+
+We are looking for a Data Analyst to join our analytics team. You will clean data, write SQL queries, build dashboards in Power BI or Tableau and present insights to stakeholders.
+
+Requirements
+- Strong SQL and Excel skills
+- Experience with Python and Pandas for data analysis
+- Knowledge of statistics and A/B testing
+- Experience building dashboards and data visualization
+- Good communication skills and stakeholder management

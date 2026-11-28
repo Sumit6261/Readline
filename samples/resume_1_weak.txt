@@ -1,0 +1,17 @@
+Rahul Sharma
+Bhopal, Madhya Pradesh
+rahul.sharma@example.com
+
+Objective
+Hard working student looking for a job in IT company where I can learn and grow.
+
+Education
+B.Tech Computer Science, RGPV Bhopal, 2022 - 2026
+
+Skills
+Python, HTML, CSS, MS Excel, teamwork
+
+Projects
+Worked on a library management project using Python.
+Responsible for making a small website using HTML and CSS.
+Helped with a college fest event team.

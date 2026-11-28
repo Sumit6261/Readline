@@ -1,0 +1,905 @@
+[
+ {
+  "id": 1,
+  "title": "Python Developer",
+  "company": "Nimbus Labs",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "3-6 LPA",
+  "required": [
+   "Python",
+   "SQL",
+   "Git",
+   "OOP"
+  ],
+  "preferred": [
+   "Django",
+   "Flask",
+   "REST APIs",
+   "Linux"
+  ],
+  "description": "Build and maintain backend services in Python. Work with databases, write clean tested code and collaborate with the product team."
+ },
+ {
+  "id": 2,
+  "title": "Junior Software Engineer",
+  "company": "Codeverse",
+  "location": "Indore",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-7 LPA",
+  "required": [
+   "Data Structures",
+   "Algorithms",
+   "OOP",
+   "Git"
+  ],
+  "preferred": [
+   "Java",
+   "Python",
+   "SQL",
+   "Agile"
+  ],
+  "description": "Develop features for web applications, fix bugs and participate in code reviews. Strong fundamentals in data structures and algorithms required."
+ },
+ {
+  "id": 3,
+  "title": "Backend Developer (Python)",
+  "company": "Stackwave",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "8-14 LPA",
+  "required": [
+   "Python",
+   "Django",
+   "REST APIs",
+   "PostgreSQL",
+   "Git"
+  ],
+  "preferred": [
+   "Docker",
+   "AWS",
+   "Redis",
+   "CI/CD"
+  ],
+  "description": "Design scalable REST APIs, optimise database queries and own backend modules end to end."
+ },
+ {
+  "id": 4,
+  "title": "Java Backend Engineer",
+  "company": "Finserve Tech",
+  "location": "Pune",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "9-16 LPA",
+  "required": [
+   "Java",
+   "Spring Boot",
+   "REST APIs",
+   "MySQL",
+   "Microservices"
+  ],
+  "preferred": [
+   "Docker",
+   "Kafka",
+   "AWS",
+   "JUnit"
+  ],
+  "description": "Develop secure microservices for a payments platform using Java and Spring Boot."
+ },
+ {
+  "id": 5,
+  "title": "Frontend Developer (React)",
+  "company": "Pixelcraft",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-8 LPA",
+  "required": [
+   "JavaScript",
+   "React",
+   "HTML",
+   "CSS",
+   "Git"
+  ],
+  "preferred": [
+   "TypeScript",
+   "Tailwind",
+   "REST APIs",
+   "Figma"
+  ],
+  "description": "Create responsive user interfaces with React, consume REST APIs and work closely with designers."
+ },
+ {
+  "id": 6,
+  "title": "Senior Frontend Engineer",
+  "company": "Brightpath",
+  "location": "Bengaluru",
+  "type": "Full-time",
+  "level": "Senior",
+  "min_exp": 5,
+  "salary": "18-30 LPA",
+  "required": [
+   "JavaScript",
+   "TypeScript",
+   "React",
+   "HTML",
+   "CSS",
+   "System Design"
+  ],
+  "preferred": [
+   "Next.js",
+   "GraphQL",
+   "Unit Testing",
+   "CI/CD"
+  ],
+  "description": "Lead frontend architecture, mentor engineers and drive performance and accessibility improvements."
+ },
+ {
+  "id": 7,
+  "title": "Full Stack Developer (MERN)",
+  "company": "Appforge",
+  "location": "Hybrid - Indore",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 1,
+  "salary": "6-12 LPA",
+  "required": [
+   "JavaScript",
+   "React",
+   "Node.js",
+   "MongoDB",
+   "Express",
+   "REST APIs"
+  ],
+  "preferred": [
+   "TypeScript",
+   "Docker",
+   "AWS",
+   "Git"
+  ],
+  "description": "Build end to end features using the MERN stack, from database schema to the user interface."
+ },
+ {
+  "id": 8,
+  "title": "Web Developer Intern",
+  "company": "Webnest",
+  "location": "Remote",
+  "type": "Internship",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "15-25k / month",
+  "required": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Git"
+  ],
+  "preferred": [
+   "React",
+   "Bootstrap",
+   "jQuery",
+   "Figma"
+  ],
+  "description": "Learn on the job while building landing pages and small web apps. Mentorship provided."
+ },
+ {
+  "id": 9,
+  "title": "PHP / WordPress Developer",
+  "company": "Digitrail",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "2.5-5 LPA",
+  "required": [
+   "PHP",
+   "MySQL",
+   "HTML",
+   "CSS",
+   "WordPress"
+  ],
+  "preferred": [
+   "JavaScript",
+   "jQuery",
+   "SEO",
+   "Git"
+  ],
+  "description": "Develop and customise WordPress themes and plugins for client websites."
+ },
+ {
+  "id": 10,
+  "title": "Data Analyst",
+  "company": "Insightly",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-8 LPA",
+  "required": [
+   "SQL",
+   "Excel",
+   "Data Visualization",
+   "Statistics"
+  ],
+  "preferred": [
+   "Python",
+   "Power BI",
+   "Tableau",
+   "Pandas"
+  ],
+  "description": "Clean and analyse business data, build dashboards and present insights to stakeholders."
+ },
+ {
+  "id": 11,
+  "title": "Senior Data Analyst",
+  "company": "Metricly",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Senior",
+  "min_exp": 4,
+  "salary": "14-24 LPA",
+  "required": [
+   "SQL",
+   "Python",
+   "Tableau",
+   "Statistics",
+   "A/B Testing",
+   "Stakeholder Management"
+  ],
+  "preferred": [
+   "Power BI",
+   "Pandas",
+   "Airflow",
+   "Data Warehousing"
+  ],
+  "description": "Own analytics for a product line: define KPIs, run experiments and guide decisions with data."
+ },
+ {
+  "id": 12,
+  "title": "Business Intelligence Developer",
+  "company": "Datavista",
+  "location": "Indore",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "7-13 LPA",
+  "required": [
+   "SQL",
+   "Power BI",
+   "ETL",
+   "Data Warehousing",
+   "Data Visualization"
+  ],
+  "preferred": [
+   "Excel",
+   "Tableau",
+   "Python",
+   "Azure"
+  ],
+  "description": "Design ETL flows, data models and Power BI dashboards for enterprise clients."
+ },
+ {
+  "id": 13,
+  "title": "Product Analyst",
+  "company": "Growthloop",
+  "location": "Hybrid - Bengaluru",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "10-18 LPA",
+  "required": [
+   "SQL",
+   "A/B Testing",
+   "Data Visualization",
+   "Excel",
+   "Google Analytics"
+  ],
+  "preferred": [
+   "Python",
+   "Looker",
+   "Product Management",
+   "Statistics"
+  ],
+  "description": "Analyse user behaviour, measure feature impact and recommend product improvements."
+ },
+ {
+  "id": 14,
+  "title": "Data Scientist",
+  "company": "Cortex AI",
+  "location": "Bengaluru",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "12-22 LPA",
+  "required": [
+   "Python",
+   "Machine Learning",
+   "Statistics",
+   "Pandas",
+   "Scikit-learn",
+   "SQL"
+  ],
+  "preferred": [
+   "Deep Learning",
+   "TensorFlow",
+   "Feature Engineering",
+   "MLOps"
+  ],
+  "description": "Develop predictive models, run experiments and deploy ML solutions that solve real business problems."
+ },
+ {
+  "id": 15,
+  "title": "Machine Learning Engineer",
+  "company": "Neurosys",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "14-26 LPA",
+  "required": [
+   "Python",
+   "Machine Learning",
+   "Deep Learning",
+   "PyTorch",
+   "Docker",
+   "Git"
+  ],
+  "preferred": [
+   "TensorFlow",
+   "MLOps",
+   "AWS",
+   "Kubernetes"
+  ],
+  "description": "Train, optimise and productionise ML models, and build the pipelines that serve them."
+ },
+ {
+  "id": 16,
+  "title": "AI / ML Intern",
+  "company": "Visionary Labs",
+  "location": "Remote",
+  "type": "Internship",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "15-30k / month",
+  "required": [
+   "Python",
+   "Machine Learning",
+   "NumPy",
+   "Pandas"
+  ],
+  "preferred": [
+   "Scikit-learn",
+   "Deep Learning",
+   "TensorFlow",
+   "Matplotlib"
+  ],
+  "description": "Assist the research team with data preparation, model training and experiment tracking."
+ },
+ {
+  "id": 17,
+  "title": "NLP Engineer",
+  "company": "Lexi AI",
+  "location": "Hyderabad",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "15-28 LPA",
+  "required": [
+   "Python",
+   "NLP",
+   "Deep Learning",
+   "PyTorch",
+   "Hugging Face"
+  ],
+  "preferred": [
+   "LLMs",
+   "Machine Learning",
+   "Docker",
+   "Git"
+  ],
+  "description": "Build language understanding systems: classification, search and summarisation."
+ },
+ {
+  "id": 18,
+  "title": "Generative AI Developer",
+  "company": "PromptWorks",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "8-16 LPA",
+  "required": [
+   "Python",
+   "LLMs",
+   "Generative AI",
+   "Prompt Engineering",
+   "REST APIs"
+  ],
+  "preferred": [
+   "NLP",
+   "FastAPI",
+   "Docker",
+   "Git"
+  ],
+  "description": "Build LLM powered applications, design prompts and evaluate output quality."
+ },
+ {
+  "id": 19,
+  "title": "Computer Vision Engineer",
+  "company": "Sightline",
+  "location": "Pune",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "12-22 LPA",
+  "required": [
+   "Python",
+   "Computer Vision",
+   "OpenCV",
+   "Deep Learning",
+   "PyTorch"
+  ],
+  "preferred": [
+   "TensorFlow",
+   "Docker",
+   "C++",
+   "Machine Learning"
+  ],
+  "description": "Develop image and video analysis models for industrial inspection."
+ },
+ {
+  "id": 20,
+  "title": "Data Engineer",
+  "company": "Pipelinr",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "11-20 LPA",
+  "required": [
+   "Python",
+   "SQL",
+   "ETL",
+   "Apache Spark",
+   "Airflow",
+   "Data Warehousing"
+  ],
+  "preferred": [
+   "Kafka",
+   "AWS",
+   "Docker",
+   "Hadoop"
+  ],
+  "description": "Design reliable batch and streaming data pipelines that power analytics and ML."
+ },
+ {
+  "id": 21,
+  "title": "DevOps Engineer",
+  "company": "Cloudcrest",
+  "location": "Pune",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "9-18 LPA",
+  "required": [
+   "Linux",
+   "Docker",
+   "CI/CD",
+   "Git",
+   "AWS",
+   "Bash"
+  ],
+  "preferred": [
+   "Kubernetes",
+   "Terraform",
+   "Jenkins",
+   "Monitoring"
+  ],
+  "description": "Automate deployments, manage cloud infrastructure and keep services reliable."
+ },
+ {
+  "id": 22,
+  "title": "Cloud Engineer (AWS)",
+  "company": "Skybridge",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "10-19 LPA",
+  "required": [
+   "AWS",
+   "Linux",
+   "Terraform",
+   "Docker",
+   "Computer Networks"
+  ],
+  "preferred": [
+   "Kubernetes",
+   "Python",
+   "CI/CD",
+   "Monitoring"
+  ],
+  "description": "Design and operate secure, cost effective AWS environments."
+ },
+ {
+  "id": 23,
+  "title": "Site Reliability Engineer",
+  "company": "Uptimely",
+  "location": "Bengaluru",
+  "type": "Full-time",
+  "level": "Senior",
+  "min_exp": 4,
+  "salary": "20-35 LPA",
+  "required": [
+   "Linux",
+   "Kubernetes",
+   "Monitoring",
+   "Python",
+   "System Design",
+   "CI/CD"
+  ],
+  "preferred": [
+   "Terraform",
+   "Go",
+   "AWS",
+   "Microservices"
+  ],
+  "description": "Improve reliability and performance of large scale distributed systems."
+ },
+ {
+  "id": 24,
+  "title": "Cybersecurity Analyst",
+  "company": "Shieldwall",
+  "location": "Hybrid - Noida",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "5-10 LPA",
+  "required": [
+   "Cybersecurity",
+   "Network Security",
+   "Linux",
+   "Computer Networks"
+  ],
+  "preferred": [
+   "SIEM",
+   "Penetration Testing",
+   "OWASP",
+   "Python"
+  ],
+  "description": "Monitor security alerts, investigate incidents and help harden systems."
+ },
+ {
+  "id": 25,
+  "title": "Penetration Tester",
+  "company": "Redteam Co",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "10-20 LPA",
+  "required": [
+   "Penetration Testing",
+   "OWASP",
+   "Linux",
+   "Network Security",
+   "Python"
+  ],
+  "preferred": [
+   "Bash",
+   "Cryptography",
+   "Cybersecurity",
+   "SIEM"
+  ],
+  "description": "Perform security assessments of web apps and networks and write clear remediation reports."
+ },
+ {
+  "id": 26,
+  "title": "QA Engineer (Manual + Automation)",
+  "company": "Testify",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "3-7 LPA",
+  "required": [
+   "Manual Testing",
+   "Test Cases",
+   "JIRA",
+   "SQL"
+  ],
+  "preferred": [
+   "Selenium",
+   "Automation Testing",
+   "Postman",
+   "Agile"
+  ],
+  "description": "Design test cases, report defects and gradually automate regression tests."
+ },
+ {
+  "id": 27,
+  "title": "SDET",
+  "company": "Qualitix",
+  "location": "Pune",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "9-17 LPA",
+  "required": [
+   "Selenium",
+   "Automation Testing",
+   "Java",
+   "Test Cases",
+   "CI/CD",
+   "Git"
+  ],
+  "preferred": [
+   "Pytest",
+   "JUnit",
+   "Postman",
+   "Agile"
+  ],
+  "description": "Build test automation frameworks and integrate them into CI pipelines."
+ },
+ {
+  "id": 28,
+  "title": "Android Developer",
+  "company": "Appvolt",
+  "location": "Indore",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-9 LPA",
+  "required": [
+   "Android",
+   "Kotlin",
+   "Java",
+   "REST APIs",
+   "Git"
+  ],
+  "preferred": [
+   "Firebase",
+   "SQLite",
+   "Agile",
+   "Unit Testing"
+  ],
+  "description": "Develop and maintain Android applications with a focus on performance and UX."
+ },
+ {
+  "id": 29,
+  "title": "Flutter Developer",
+  "company": "Crossplat",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-9 LPA",
+  "required": [
+   "Flutter",
+   "REST APIs",
+   "Git",
+   "Firebase"
+  ],
+  "preferred": [
+   "Android",
+   "iOS",
+   "Agile",
+   "UI/UX"
+  ],
+  "description": "Build cross platform mobile apps with Flutter."
+ },
+ {
+  "id": 30,
+  "title": "UI/UX Designer",
+  "company": "Designhaus",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-9 LPA",
+  "required": [
+   "Figma",
+   "UI/UX",
+   "Wireframing",
+   "Prototyping",
+   "User Research"
+  ],
+  "preferred": [
+   "Adobe XD",
+   "Photoshop",
+   "HTML",
+   "CSS"
+  ],
+  "description": "Design intuitive interfaces, run usability tests and hand off assets to developers."
+ },
+ {
+  "id": 31,
+  "title": "Product Manager (Associate)",
+  "company": "Launchpad",
+  "location": "Bengaluru",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "14-24 LPA",
+  "required": [
+   "Product Management",
+   "Requirement Gathering",
+   "Stakeholder Management",
+   "Agile",
+   "Market Research"
+  ],
+  "preferred": [
+   "SQL",
+   "JIRA",
+   "A/B Testing",
+   "Data Visualization"
+  ],
+  "description": "Own the roadmap for a feature area, write specs and work with engineering and design."
+ },
+ {
+  "id": 32,
+  "title": "Business Analyst",
+  "company": "Bizlogic",
+  "location": "Indore",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-8 LPA",
+  "required": [
+   "Requirement Gathering",
+   "SQL",
+   "Excel",
+   "Stakeholder Management"
+  ],
+  "preferred": [
+   "Power BI",
+   "JIRA",
+   "Agile",
+   "Data Visualization"
+  ],
+  "description": "Translate business needs into clear requirements and support delivery teams."
+ },
+ {
+  "id": 33,
+  "title": "Project Coordinator / Scrum Master",
+  "company": "Deliverly",
+  "location": "Hybrid - Bhopal",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "6-12 LPA",
+  "required": [
+   "Scrum",
+   "Agile",
+   "Project Management",
+   "Stakeholder Management",
+   "JIRA"
+  ],
+  "preferred": [
+   "Requirement Gathering",
+   "Excel"
+  ],
+  "description": "Run sprint ceremonies, remove blockers and keep stakeholders updated."
+ },
+ {
+  "id": 34,
+  "title": "Digital Marketing Executive",
+  "company": "Reachly",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "2.5-5 LPA",
+  "required": [
+   "SEO",
+   "Social Media Marketing",
+   "Content Marketing",
+   "Google Analytics"
+  ],
+  "preferred": [
+   "Google Ads",
+   "Email Marketing",
+   "Copywriting",
+   "Market Research"
+  ],
+  "description": "Plan and run campaigns across search, social and email and report on performance."
+ },
+ {
+  "id": 35,
+  "title": "Performance Marketer",
+  "company": "Adlift",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "6-12 LPA",
+  "required": [
+   "Google Ads",
+   "Google Analytics",
+   "A/B Testing",
+   "Excel",
+   "Market Research"
+  ],
+  "preferred": [
+   "SEO",
+   "Email Marketing",
+   "Data Visualization",
+   "Copywriting"
+  ],
+  "description": "Manage paid campaigns, optimise cost per acquisition and run creative experiments."
+ },
+ {
+  "id": 36,
+  "title": "Content Strategist",
+  "company": "Wordsmith",
+  "location": "Remote",
+  "type": "Full-time",
+  "level": "Mid",
+  "min_exp": 2,
+  "salary": "5-10 LPA",
+  "required": [
+   "Content Marketing",
+   "SEO",
+   "Copywriting",
+   "Social Media Marketing"
+  ],
+  "preferred": [
+   "Google Analytics",
+   "Market Research",
+   "Email Marketing"
+  ],
+  "description": "Plan content calendars, write long-form pieces and measure organic growth."
+ },
+ {
+  "id": 37,
+  "title": "Embedded Systems Engineer",
+  "company": "Circuitry",
+  "location": "Pune",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "4-9 LPA",
+  "required": [
+   "C",
+   "C++",
+   "Operating Systems",
+   "Data Structures"
+  ],
+  "preferred": [
+   "Linux",
+   "Python",
+   "Computer Networks",
+   "MATLAB"
+  ],
+  "description": "Develop firmware for IoT devices and debug hardware-software issues."
+ },
+ {
+  "id": 38,
+  "title": "Network Engineer",
+  "company": "Netcore",
+  "location": "Bhopal",
+  "type": "Full-time",
+  "level": "Entry",
+  "min_exp": 0,
+  "salary": "3-7 LPA",
+  "required": [
+   "Computer Networks",
+   "Network Security",
+   "Linux"
+  ],
+  "preferred": [
+   "Cybersecurity",
+   "Bash",
+   "Monitoring"
+  ],
+  "description": "Configure, monitor and troubleshoot enterprise networks."
+ }
+]

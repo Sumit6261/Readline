@@ -1,0 +1,22 @@
+Rahul Sharma
+Bhopal, Madhya Pradesh | +91 98765 43210 | rahul.sharma@example.com
+github.com/rahulsharma-dev
+
+Summary
+Computer Science student with hands-on experience in Python, SQL and data analysis, looking for a Data Analyst role.
+
+Education
+B.Tech Computer Science, RGPV Bhopal, 2022 - 2026, CGPA 8.1
+
+Skills
+Python, SQL, Pandas, NumPy, MS Excel, HTML, CSS, Git, Data Visualization, Statistics
+
+Projects
+- Built a library management system in Python and SQLite used by 3 college departments.
+- Analysed sales data of 10,000 rows using Pandas and created charts with Matplotlib.
+- Developed a responsive portfolio website using HTML, CSS and JavaScript.
+
+Internship
+Data Analyst Intern, Brightworks Pvt Ltd, Jun 2025 - Aug 2025
+- Cleaned and prepared customer datasets for the sales team.
+- Created weekly reports in Excel.
